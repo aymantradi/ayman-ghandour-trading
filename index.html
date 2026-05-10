@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة أيمن غندور للتجارة | المعرض الرقمي</title>
+    <link rel="icon" type="image/jpg" href="https://i.postimg.cc/02dgrvxP/shʿar-alshrkt-2026.jpg">
+    <style>
+        :root {
+            --primary-dark: #1a252f;
+            --korean-red: #c0392b;
+            --chinese-blue: #2980b9;
+            --pvc-green: #27ae60;
+            --iron-gold: #b8860b;
+            --bg-light: #f4f7f6;
+            --whatsapp-color: #25d366;
+            --map-color: #ea4335;
+        }
+
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: var(--bg-light); margin: 0; padding: 0; color: #333; }
+        header { background-color: var(--primary-dark); color: white; padding: 35px 20px; text-align: center; border-bottom: 5px solid var(--korean-red); }
+        .logo-img { width: 140px; height: auto; border-radius: 12px; margin-bottom: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); }
+        .container { width: 95%; max-width: 1200px; margin: 30px auto; }
+        
+        .section-header { text-align: center; margin: 50px 0 30px; }
+        .section-title { margin: 0; padding-bottom: 10px; font-size: 1.8em; font-weight: bold; border-bottom: 4px solid; display: inline-block; min-width: 250px; }
+        .section-desc { margin: 15px auto; color: #666; max-width: 800px; line-height: 1.6; font-size: 1.1em; }
+        
+        .korean-style .section-title { border-bottom-color: var(--korean-red); color: var(--korean-red); }
+        .chinese-style .section-title { border-bottom-color: var(--chinese-blue); color: var(--chinese-blue); }
+        .pvc-style .section-title { border-bottom-color: var(--pvc-green); color: var(--pvc-green); }
+        .iron-style .section-title { border-bottom-color: var(--iron-gold); color: var(--iron-gold); }
+
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+        .gallery-item { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 3px 8px rgba(0,0,0,0.08); transition: 0.3s; cursor: pointer; }
+        .gallery-item:hover { transform: translateY(-5px); box-shadow: 0 6px 15px rgba(0,0,0,0.15); }
+        .gallery-item img { width: 100%; height: 250px; object-fit: cover; display: block; }
+        
+        .section-inquiry { text-align: center; margin: 25px 0 60px; }
+        .section-inquiry a { display: inline-block; padding: 12px 40px; color: white; text-decoration: none; border-radius: 30px; font-weight: bold; font-size: 1.1em; transition: 0.3s; }
+        .btn-korean { background-color: var(--korean-red); }
+        .btn-chinese { background-color: var(--chinese-blue); }
+        .btn-pvc { background-color: var(--pvc-green); }
+        .btn-iron { background-color: var(--iron-gold); }
+        
+        #lightbox { display: none; position: fixed; z-index: 2000; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.9); justify-content: center; align-items: center; cursor: pointer; }
+        #lightbox img { max-width: 90%; max-height: 85%; border-radius: 8px; }
+        .close-btn { position: absolute; top: 20px; right: 30px; color: white; font-size: 40px; font-weight: bold; }
+        
+        .whatsapp-float { position: fixed; bottom: 20px; left: 20px; background: var(--whatsapp-color); color: white; padding: 15px 25px; border-radius: 50px; text-decoration: none; font-weight: bold; z-index: 1000; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+        
+        footer { background: var(--primary-dark); color: white; text-align: center; padding: 40px 20px; margin-top: 60px; }
+        .map-link { display: inline-block; margin-top: 15px; color: #fff; text-decoration: none; background: var(--map-color); padding: 10px 25px; border-radius: 20px; font-weight: bold; transition: 0.3s; }
+    </style>
+</head>
+<body>
+
+<div id="lightbox" onclick="closeImage()">
+    <span class="close-btn">×</span>
+    <img id="lightbox-img" src="">
+</div>
+
+<header>
+    <img src="https://i.postimg.cc/02dgrvxP/shʿar-alshrkt-2026.jpg" alt="شعار أيمن غندور" class="logo-img">
+    <h1>شركة أيمن غندور للتجارة</h1>
+    <p>الجودة والمصداقية في مواد البناء</p>
+</header>
+
+<div class="container">
+
+    <div class="section-header korean-style">
+        <h2 class="section-title">القرميد المعدني الكوري</h2>
+        <p class="section-desc">أجود أنواع القرميد المعدني المطلي بحبيبات الرمل لضمان ثبات الألوان وعزل الحرارة، بتصميمات عصرية تناسب أرقى الفلل والمباني.</p>
+    </div>
+    <div class="gallery-grid">
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/R0qKTrWN/Whats-App-Image-2026-04-26-at-9-01-21-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/rwf5WyFv/Whats-App-Image-2026-04-05-at-9-24-03-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/Gp9Gj0Hg/Whats-App-Image-2026-04-05-at-9-24-06-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/g0r8K9nS/Whats-App-Image-2026-04-05-at-9-24-07-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/tg7Wz0Yc/Whats-App-Image-2026-04-05-at-9-24-07-AM(1).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/W4tg7RhC/Whats-App-Image-2026-04-05-at-9-24-10-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/KY4B5XRd/Whats-App-Image-2026-04-05-at-9-24-13-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/LshLVdJF/Whats-App-Image-2026-04-05-at-9-24-15-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/yNWcTqD4/Whats-App-Image-2026-04-05-at-9-24-15-AM(2).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/6QTnhs8N/Whats-App-Image-2026-04-05-at-9-24-17-AM(1).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/xdqMPrXn/Whats-App-Image-2026-04-05-at-9-24-17-AM(2).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/JhtZQwsz/Whats-App-Image-2026-04-08-at-10-08-11-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/pdyzBNmd/Whats-App-Image-2026-04-08-at-10-08-12-AM.jpg"></div>
+    </div>
+    <div class="section-inquiry"><a href="https://wa.me/966554582737" class="btn-korean">إستفسر عن القرميد الكوري</a></div>
+
+    <div class="section-header chinese-style">
+        <h2 class="section-title">قرميد معدني موديل كوري</h2>
+        <p class="section-desc">خيار عملي واقتصادي يجمع بين المظهر الأنيق للموديل الكوري والمتانة، متوفر بعدة ألوان زاهية لتناسب جميع الأذواق.</p>
+    </div>
+    <div class="gallery-grid">
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/k5DYRp9q/IMG-20260122-WA0020.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/xTYs3Cnf/20241028-091323.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/Z5sVmxNX/20250630-092918.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/htZpn1xn/20250630-092942(1).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/9QgJ2YTC/20250630-093229.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/nhh0NPXq/20250917-094019.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/RZpXmLfV/Whats-App-Image-2026-04-21-at-11-35-17-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/XY1QWk5m/20250917-094104.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/GmgqRxYt/20250917-094146.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/g0w42Lqw/IMG-20260107-104800-edit-241565900936338.jpg"></div>
+    </div>
+    <div class="section-inquiry"><a href="https://wa.me/966554582737" class="btn-chinese">إستفسر عن قرميد موديل كوري</a></div>
+
+    <div class="section-header pvc-style">
+        <h2 class="section-title">ألواح PVC ( بديل قرميد بلاستيك )</h2>
+        <p class="section-desc">الحل الأمثل لمقاومة الحرارة والرطوبة العالية. خفيفة الوزن، صلبة جداً، وسهلة التركيب، وتعتبر البديل العصري والأفضل للقرميد التقليدي.</p>
+    </div>
+    <div class="gallery-grid">
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/W4XX7D09/Whats-App-Image-2026-04-20-at-10-08-40-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/zf00kLT4/Whats-App-Image-2026-04-20-at-10-59-57-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/WbXQDrrW/Whats-App-Image-2026-03-03-at-2-37-29-PM(2).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/3JnPyppL/Whats-App-Image-2026-03-03-at-2-37-30-PM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/SNDwX88r/Whats-App-Image-2026-03-03-at-2-37-30-PM(1).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/Gt3Xr7MF/ASA-Synthetic-Resin-Sloped-Ridge-End-Cap-PVC-Corrugated-Roofing-Sheets-and-Accessories-jpg-300x300.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/gjMN0V5h/Whats-App-Image-2026-03-03-at-2-37-27-PM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/ZnfVq8gx/Whats-App-Image-2026-03-03-at-2-37-29-PM(1).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/RhPX078b/Whats-App-Image-2026-03-03-at-2-37-30-PM(2).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/br63vxMK/Whats-App-Image-2026-03-03-at-2-37-31-PM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/RhPX078Y/Whats-App-Image-2026-03-03-at-2-37-31-PM(1).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/D0CBzrDH/Whats-App-Image-2026-03-03-at-2-37-31-PM(2).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/h4MCMnjf/Whats-App-Image-2026-03-03-at-2-37-32-PM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/h4MCMnjS/Whats-App-Image-2026-03-03-at-2-37-32-PM(1).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/2jTHTY6S/Whats-App-Image-2026-04-27-at-3-48-07-PM.jpg"></div>
+    </div>
+    <div class="section-inquiry"><a href="https://wa.me/966554582737" class="btn-pvc">إستفسر عن ألواح PVC</a></div>
+
+    <div class="section-header iron-style">
+        <h2 class="section-title">إكسسوارات ومستلزمات الحديد واللكسان</h2>
+        <p class="section-desc">توفير شامل لكافة المستلزمات الصناعية والإنشائية، من أجود أنواع اللكسان إلى مستلزمات اللحام والتثبيت، لضمان تنفيذ أعمالكم بأعلى جودة.</p>
+    </div>
+    <div class="gallery-grid">
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/BZPSK202/575-through-bolt-galvanized-iron-yellow-zinc-plated-2-7.avif"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/qB6J32T3/616ZTkj-Xgi-L-AC-UF894-1000-QL80.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/G3TLyvCB/61DI6H-d8CL.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/h4QDdVBQ/71MQa-AHq-V5L-AC-SY300-SX300-QL70-ML2.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/BZPSK20F/79799962.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/G3TLyvCG/815RYPMDWOL-AC-UF1000-1000-QL80.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/T25dDn6J/b1.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/2jLkZnDQ/b2.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/zXmJS3zb/b3.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/4NCJbnfH/c2o5txlmlznks1jdu1hwv0hxagvfdz09-k3ycq4vpbe4ugtcu.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/HsGp4jYy/e.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/PrGtzNXD/e1.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/02g8drkm/imageds.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/hPFSbhDT/images.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/RVrMQqSw/l1.webp"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/MKkWbX67/l2.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/wTK6c3qh/m1.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/PrGtzNXb/m2.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/5Ncxqj4s/m3.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/4NCJbnf1/mild-steel-welding-electrode-500x500.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/nc8HYMFT/Nylon-Roller-White.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/xTr0yqfR/p1.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/BQWqctSY/p2.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/wTK6c3qb/q1.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/02g8drkB/r.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/HsGp4jYN/r1.png"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/fT4wjkzG/r2.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/65s9LT6s/r3.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/RVcvP9hs/t1.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/ncvndZrg/t4.webp"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/fTxMHZk4/u.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/Dyq7CFm3/u1.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/VLjz715Q/w1.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/CLjwvYdV/w2.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/c4QdDZ6S/w3.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/c4QdDZ6W/w4.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/5NwfP1jf/Whats-App-Image-2026-04-05-at-8-41-10-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/GhkbMr9d/Whats-App-Image-2026-04-05-at-8-41-10-AM(1).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/yYF7fBWV/Whats-App-Image-2026-04-05-at-8-41-11-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/02p9txrb/Whats-App-Image-2026-04-05-at-8-41-12-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/xTK9sYqf/Whats-App-Image-2026-04-05-at-8-41-12-AM(1).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/5NwfP1j9/Whats-App-Image-2026-04-05-at-8-41-12-AM(2).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/ZKrJfZ05/Whats-App-Image-2026-04-05-at-8-41-12-AM(3).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/P5TT9c8J/Whats-App-Image-2026-04-05-at-8-41-13-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/WbMs9jtd/Whats-App-Image-2026-04-05-at-8-41-13-AM(1).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/6pttgSGQ/Whats-App-Image-2026-04-05-at-8-41-13-AM(2).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/13ss2TNt/Whats-App-Image-2026-04-05-at-8-41-13-AM(3).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/YCMMZVmG/Whats-App-Image-2026-04-05-at-8-41-14-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/FHNN8qJ1/Whats-App-Image-2026-04-05-at-8-41-14-AM(1).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/VkmmpTbd/Whats-App-Image-2026-04-05-at-8-41-14-AM(2).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/4xssqMhc/Whats-App-Image-2026-04-05-at-8-41-15-AM(1).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/XY44mhyw/Whats-App-Image-2026-04-05-at-8-41-15-AM(2).jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/dVwwpXTG/Whats-App-Image-2026-04-05-at-8-41-16-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/Z5442gyF/Whats-App-Image-2026-04-14-at-12-04-34-PM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/bwppWM26/Whats-App-Image-2026-05-03-at-9-47-11-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/NjDBc41R/Whats-App-Image-2026-05-03-at-9-47-29-AM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/JzMMvgBx/y.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/T30f69rr/brghy-ras-rysht-1.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/K8fx2Nnr/k1.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/pLCRHZDk/k2.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/Vkgm8Rj7/k3.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/Z5H4ScrV/k6.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/cLh0SmQ9/lksan.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/bwrgLYNM/t1.png"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/pLrCkVXB/t2.png"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/dVWsP6F0/t3.png"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/P5JyKfrB/t4.png"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/RCnN7kBX/Whats-App-Image-2026-05-10-at-3-17-30-PM.jpg"></div>
+        <div class="gallery-item" onclick="openImage(this)"><img src="https://i.postimg.cc/J7BGNfL6/Whats-App-Image-2026-05-10-at-3-18-30-PM.jpg"></div>
+    </div>
+    <div class="section-inquiry"><a href="https://wa.me/966554582737" class="btn-iron">إستفسر عن مستلزمات الحديد واللكسان</a></div>
+
+</div>
+
+<a href="https://wa.me/966554582737" class="whatsapp-float">تواصل معنا الآن عبر واتساب</a>
+
+<footer>
+    <p>جميع الحقوق محفوظة لشركة أيمن غندور للتجارة © 2026</p>
+    <a href="http://googleusercontent.com/maps.google.com/7" target="_blank" class="map-link">📍 موقعنا على خرائط جوجل</a>
+</footer>
+
+<script>
+    function openImage(element) {
+        var imgSrc = element.getElementsByTagName('img')[0].src;
+        document.getElementById('lightbox-img').src = imgSrc;
+        document.getElementById('lightbox').style.display = 'flex';
+    }
+    function closeImage() {
+        document.getElementById('lightbox').style.display = 'none';
+    }
+</script>
+
+</body>
+</html>
